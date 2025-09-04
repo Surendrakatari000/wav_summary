@@ -1,0 +1,3 @@
+whisper
+requests
+python-dotenv
